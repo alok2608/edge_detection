@@ -1,0 +1,13 @@
+{
+  "name": "edge-web-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc && copyfiles -u 1 public/* dist/"
+  },
+  "devDependencies": {
+    "copyfiles": "^2.4.1",
+    "typescript": "^5.4.5"
+  }
+}
+

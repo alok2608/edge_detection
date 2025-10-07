@@ -1,0 +1,17 @@
+# Android
+*.iml
+.gradle/
+local.properties
+.idea/
+app/build/
+build/
+
+# NDK
+*.o
+*.so
+
+# Node/Web
+node_modules/
+web/dist/
+*.log
+
